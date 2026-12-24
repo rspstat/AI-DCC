@@ -1,0 +1,39 @@
+# --- Secrets / credentials (never commit) ---
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+credentials*.json
+client_secret*.json
+service-account*.json
+secrets.*
+.claude/settings.local.json
+
+# --- Competition raw data & intermediates (large / redistribution-restricted) ---
+# (model weights such as *.ckpt, *.joblib, *.pt are intentionally NOT ignored:
+#  the final submission must bundle them)
+*.wav
+*.zip
+*.npz
+*.pkl
+data/
+mission*-data/
+대학부 데이터/
+
+# --- Notebook / Python artifacts ---
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
